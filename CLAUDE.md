@@ -8,8 +8,9 @@
   (`delphside/programme`), pinned at a commit of this repository's choosing.
   `.claude/skills` and `.claude/agents` link into it. Run
   `git submodule update --init` after a clone or a pull that moves the pin.
-- **The `docs/` paths and the root README in the imported rules are the
-  programme's**, read in `programme/`.
+- **The `docs/` and `scripts/` paths and the root README in the imported rules
+  are the programme's**, read in `programme/`. The pinned `programme/` is
+  read-only: never change it from here.
 - **Records are in the live checkout.**
   - `records/` and `applications/` paths are read and changed in the programme
     repository's live checkout, never in the pinned submodule.
