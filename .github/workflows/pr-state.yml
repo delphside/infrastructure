@@ -45,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          # The pinned programme: its programme file (config/programme.toml), #485.
+          # The pinned programme: its programme file (config/programme.toml), delphside/tile-lite-elite#485.
           submodules: true
 
       # The programme's records, at the head of its main: this application's
